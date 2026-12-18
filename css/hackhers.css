@@ -80,6 +80,8 @@ button {
   z-index: 10;
   inset: 0 0 auto;
   padding: 0.9rem clamp(1rem, 2.5vw, 2rem);
+  border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-bg);
 }
 
 .site-nav {
